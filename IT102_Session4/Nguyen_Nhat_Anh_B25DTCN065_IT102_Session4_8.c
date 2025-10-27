@@ -1,0 +1,18 @@
+#include<stdio.h>
+int main(){
+    int a, b, c;
+    printf(" Nhap vao canh a cua tam giac: ");
+    scanf(" %d", &a);
+    printf(" Nhap vao canh b cua tam giac: ");
+    scanf(" %d", &b);
+    printf(" Nhap vao canh c cua tam giac: ");
+    scanf(" %d", &c);
+
+    if(a + b > c && a + c > b && b + c > a){
+        printf(" La 3 canh tam giac");
+    }else
+        printf(" Khong phai 3 canh cua tam giac");
+
+	return 0;
+}
+
